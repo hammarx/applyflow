@@ -19,10 +19,6 @@ import { AppRow } from './components/AppRow.jsx'
 import { DetailPanel } from './components/DetailPanel.jsx'
 import { ConfirmDelete } from './components/ConfirmDelete.jsx'
 
-const TODAY_LABEL = new Date().toLocaleDateString('en-GB', {
-  weekday: 'long', day: 'numeric', month: 'long', year: 'numeric',
-})
-
 export default function App() {
   const [apps, setApps] = useState(loadApps)
   const [view, setView] = useState('board')
@@ -157,7 +153,6 @@ export default function App() {
       <main className="main">
         <header className="topbar">
           <div>
-            <div className="eyebrow">{TODAY_LABEL}</div>
             <h1 className="hero-title">Good to see you. <em>Keep going.</em></h1>
             <p className="hero-subtitle">Your applications, conversations, and next moves — all in one calm place.</p>
           </div>
